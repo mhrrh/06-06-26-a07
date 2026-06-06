@@ -174,7 +174,7 @@ char calcLetterGrade(double finalScore){
   else if (finalScore >= 2.0){
     grade = 'C';
   }
-  else if (finalscore >= 1.2){
+  else if (finalScore >= 1.2){
     grade = 'D';
   }
   else {
